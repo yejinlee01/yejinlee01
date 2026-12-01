@@ -68,4 +68,5 @@ I work across space, clothing, furniture and graphics — and lately, I turn arc
 Korean (Native) · English (Fluent) · Japanese (Intermediate)
 
 #### 📫 Contact
-soosoocy@gmail.com
+- 📧 soosoocy@gmail.com
+- 💼 [LinkedIn](https://www.linkedin.com/in/yejin-lee-7376363a6/)
